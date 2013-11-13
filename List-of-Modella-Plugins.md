@@ -2,6 +2,8 @@
 
 - [Adapters](#adapter-sync-layer-plugins)
 - [Attribute Utilities](#attribute-utilities)
+- [Events](#events)
+- [Misc](#misc)
 - [Security](#security-plugins)
 
 ## Adapter (Sync Layer) Plugins
