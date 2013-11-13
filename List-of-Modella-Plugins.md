@@ -6,6 +6,7 @@
 - [Misc](#misc)
 - [Security](#security-plugins)
 
+<a name='wiki-adapter-sync-layer-plugins'></a>
 ## Adapter (Sync Layer) Plugins
 
 - [modella/ajax](/modella/ajax) - RESTful AJAX HTTP adapter.
@@ -15,21 +16,24 @@
 - [alexmingoia/modella-mysql](/alexmingoia/modella-mysql) - MySQL database adapter.
 - [alexmingoia/modella-memory](/alexmingoia/modella-memory) - In memory adapter.
 
+<a name='wiki-attribute-utilities'></a>
 ## Attribute Utilities
 
 - [modella/validators](/modella/validators) - Validations for attributes
 - [modella/slug](/modella/slug) - Slug generation on attributes
 
+<a name='wiki-events'></a>
 ## Events
 
 - [modella/change-saved](/modella/change-saved) - `change saved` event for when dirty attrs are persisted.
 
+<a name='wiki-misc'></a>
 ## Misc.
 
 - [modella/friendly-errors](/modella/friendly-errors) - add friendly error messages to attributes.
 - [modella/save-invalid](/modella/save-invalid) - Save invalid models and mark them as dirty in the database.
 
-
+<a name='wiki-security-plugins'></a>
 ## Security Plugins
 
 - [modella/auth](/modella/auth) - Authorization plugin.
