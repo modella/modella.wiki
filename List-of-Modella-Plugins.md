@@ -30,6 +30,7 @@
 <a name='wiki-misc'></a>
 ## Misc.
 
+- [alexmingoia/modella-resource](/alexmingoia/modella-resource) - Expose Modella models via RESTful resource middleware (for use with Express).
 - [modella/friendly-errors](/modella/friendly-errors) - add friendly error messages to attributes.
 - [modella/save-invalid](/modella/save-invalid) - Save invalid models and mark them as dirty in the database.
 
