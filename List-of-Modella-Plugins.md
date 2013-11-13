@@ -1,0 +1,35 @@
+## Categories
+
+- [Adapters](#adapter-sync-layer-plugins)
+- [Attribute Utilities](#attribute-utilities)
+- [Security](#security-plugins)
+
+## Adapter (Sync Layer) Plugins
+
+- [modella/ajax](/modella/ajax) - RESTful AJAX HTTP adapter.
+- [modella/ejdb](/modella/ejdb) - Ejdb database adapter.
+- [modella/leveldb](/modella/leveldb) - Leveldb database adapter.
+- [modella/mongo](/modella/mongo) - Mongo database adapter.
+- [alexmingoia/modella-mysql](/alexmingoia/modella-mysql) - MySQL database adapter.
+- [alexmingoia/modella-memory](/alexmingoia/modella-memory) - In memory adapter.
+
+## Attribute Utilities
+
+- [modella/validators](/modella/validators) - Validations for attributes
+- [modella/slug](/modella/slug) - Slug generation on attributes
+
+## Events
+
+- [modella/change-saved](/modella/change-saved) - `change saved` event for when dirty attrs are persisted.
+
+## Misc.
+
+- [modella/friendly-errors](/modella/friendly-errors) - add friendly error messages to attributes.
+- [modella/save-invalid](/modella/save-invalid) - Save invalid models and mark them as dirty in the database.
+
+
+## Security Plugins
+
+- [modella/auth](/modella/auth) - Authorization plugin.
+- [modella/filter](/modella/filter) - Filter sensitive fields from a JSON blob.
+- [modella/protection](/modella/protection) - Mass-assignment protection.
