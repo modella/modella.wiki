@@ -21,6 +21,7 @@
 
 - [modella/validators](/modella/validators) - Validations for attributes
 - [modella/slug](/modella/slug) - Slug generation on attributes
+- [ramitos/modella-level-relations](/ramitos/modella-level-relations) - levelup based modella relations
 
 <a name='wiki-events'></a>
 ## Events
