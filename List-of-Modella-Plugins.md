@@ -15,6 +15,7 @@
 - [modella/mongo](/modella/mongo) - Mongo database adapter.
 - [alexmingoia/modella-mysql](/alexmingoia/modella-mysql) - MySQL database adapter.
 - [alexmingoia/modella-memory](/alexmingoia/modella-memory) - In memory adapter.
+- [staygrimm/modella-pouchdb](/staygrimm/modella-pouchdb) - PouchDB database adapter.
 
 <a name='wiki-attribute-utilities'></a>
 ## Attribute Utilities
