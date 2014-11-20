@@ -23,7 +23,7 @@
 - [modella/validators](/modella/validators) - Validations for attributes
 - [modella/slug](/modella/slug) - Slug generation on attributes
 - [ramitos/modella-level-relations](https://github.com/ramitos/modella-level-relations) - levelup based modella relations
-- [deedubs/modella-joi-validator](deedubs/modella-joi-validator) - Use [hapijs/joi](hapijs/joi) to validate attributes.
+- [deedubs/modella-joi-validator](/deedubs/modella-joi-validator) - Use [hapijs/joi](hapijs/joi) to validate attributes.
 
 <a name='wiki-events'></a>
 ## Events
