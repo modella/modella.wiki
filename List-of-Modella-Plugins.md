@@ -44,3 +44,4 @@
 - [modella/auth](/modella/auth) - Authorization plugin.
 - [modella/filter](/modella/filter) - Filter sensitive fields from a JSON blob.
 - [modella/protection](/modella/protection) - Mass-assignment protection.
+- [modella/bcrypt](/aukan/modella-bcrypt) - Encrypt password using bcrypt.
